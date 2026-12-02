@@ -1,0 +1,52 @@
+{
+  "selected_model": "Random Forest",
+  "selection_metric": "validation average precision",
+  "validation_average_precision": {
+    "Logistic Regression": 0.6987641065990708,
+    "Random Forest": 0.8588037486864016
+  },
+  "test_metrics": {
+    "Logistic Regression": {
+      "threshold": 0.9999995754569581,
+      "precision": 0.7971014492753623,
+      "recall": 0.7746478873239436,
+      "f1": 0.7857142857142857,
+      "roc_auc": 0.960851249466295,
+      "average_precision": 0.6808825899617453,
+      "confusion_matrix": [
+        [
+          42474,
+          14
+        ],
+        [
+          16,
+          55
+        ]
+      ]
+    },
+    "Random Forest": {
+      "threshold": 0.10992740208725271,
+      "precision": 0.7887323943661971,
+      "recall": 0.7887323943661971,
+      "f1": 0.7887323943661971,
+      "roc_auc": 0.953952698491836,
+      "average_precision": 0.7983697996199838,
+      "confusion_matrix": [
+        [
+          42473,
+          15
+        ],
+        [
+          15,
+          56
+        ]
+      ]
+    }
+  },
+  "threshold_selected_on_validation": 0.10992740208725271,
+  "dataset_rows_after_cleaning": 283726,
+  "class_counts": {
+    "0": 283253,
+    "1": 473
+  }
+}
